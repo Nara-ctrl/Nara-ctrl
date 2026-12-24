@@ -20,6 +20,15 @@
 
 </div>
 
+## GitHub Statistics
+
+<div align="center">
+
+<img src="./profile/stats.svg" height="170" alt="GitHub stats"/>
+<img src="./profile/top-langs.svg" height="170" alt="Top languages"/>
+
+</div>
+
 ## Featured Projects
 
 | Project | About |
