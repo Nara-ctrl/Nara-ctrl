@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Nara%20Archive&fontColor=ffffff&fontSize=50&fontAlignY=35" width="100%" alt="Nara Archieve"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Nara%20Archieve&fontColor=ffffff&fontSize=50&fontAlignY=35" width="100%" alt="Nara Archieve"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Nara;University+student+from+Indonesia;Android+tools+and+game+projects" alt="Typing intro"/>
 
